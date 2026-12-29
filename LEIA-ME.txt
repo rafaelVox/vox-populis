@@ -1,0 +1,25 @@
+VOX POPULIS — PORTAL OFICIAL DE LENORA
+
+COMO ABRIR:
+1. Extraia a pasta do ZIP.
+2. Abra a pasta VOX-POPULIS-SITE.
+3. Dê dois cliques em index.html para abrir no navegador.
+
+ARQUIVOS:
+- index.html: conteúdo e estrutura.
+- style.css: aparência do site.
+- script.js: links e pequenas interações.
+- assets/logo-vox.webp: logo enviada.
+
+COMO COLOCAR OS LINKS:
+1. Abra script.js no Bloco de Notas ou VS Code.
+2. Dentro do objeto LINKS, cole os endereços entre aspas:
+   discord: "https://discord.gg/SEU-LINK",
+   tiktok: "https://www.tiktok.com/@SEU-PERFIL",
+   support: "LINK-DA-PAGINA-DE-APOIO",
+   lenoraFM: "LINK-DA-LENORA-FM",
+   lenoraJazz: "LINK-DA-LENORA-JAZZ"
+3. Salve o arquivo.
+
+Os links ainda estão vazios porque os endereços reais não foram enviados nesta conversa.
+O site ainda não está publicado na internet; ele abre localmente no computador.
