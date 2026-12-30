@@ -1,290 +1,163 @@
-
-```html
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8f3e8">
-  <meta name="description" content="Portal oficial de Vox Populis, no estado fictício de Lenora.">
-  <title>Vox Populis — Portal Oficial de Lenora</title>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f2e8">
+  <meta name="description" content="Portal oficial de Vox Populis, cidade de roleplay no estado fictício de Lenora.">
+  <title>Vox Populis — Lenora</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-  <div class="topbar">
-    <span>ESTADO DE LENORA · ESTADOS UNIDOS</span>
-    <span class="topbar-right">PORTAL OFICIAL DE VOX POPULIS</span>
-  </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Vox Populis - início">
-      <img src="assets/logo-vox.webp" alt="Logo de Vox Populis">
-      <span class="brand-text">
+    <a class="brand" href="#inicio" aria-label="Vox Populis — início">
+      <span class="brand-mark">
+        <img src="assets/logo-vox.png" alt="Logo de Vox Populis" data-fallback="logo">
+        <span class="brand-monogram" aria-hidden="true">VP</span>
+      </span>
+      <span class="brand-copy">
         <strong>VOX POPULIS</strong>
-        <small>PORTAL OFICIAL DE LENORA</small>
+        <small>ESTADO DE LENORA</small>
       </span>
     </a>
 
-    <button
-      class="menu-toggle"
-      id="menuToggle"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="mainNav"
-      type="button"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
     </button>
 
-    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
-      <a class="nav-link" href="#inicio">Início</a>
-
-      <details class="nav-dropdown">
-        <summary>A cidade</summary>
-        <div class="dropdown-panel">
-          <a href="#sobre">Sobre Vox Populis</a>
-          <a href="#mapa">Mapa de Lenora</a>
-        </div>
-      </details>
-
-      <a class="nav-link" href="#radios">Rádios</a>
-
-      <details class="nav-dropdown">
-        <summary>Comunidade</summary>
-        <div class="dropdown-panel">
-          <a href="#comunidade">Canais oficiais</a>
-          <a href="#comunidade">Apoie Vox Populis</a>
-        </div>
-      </details>
-
-      <a class="nav-discord" id="headerDiscordLink" href="#comunidade" target="_blank" rel="noopener">
-        Discord <span>↗</span>
-      </a>
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Vox Populis</a>
+      <a href="#lenora">Lenora</a>
+      <a href="#radio">Rádios</a>
+      <a href="#comunidade">Comunidade</a>
+      <a class="nav-cta" href="https://discord.gg/r38MKpEkjY" target="_blank" rel="noopener noreferrer">Entrar no Discord <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
-  <main>
-
-    <!-- DESTAQUE PRINCIPAL -->
+  <main id="conteudo">
     <section class="hero" id="inicio">
-      <div class="hero-inner">
-        <div class="hero-content">
-          <div class="hero-kicker">
-            <span class="kicker-line"></span>
-            <p>UMA CIDADE NO ESTADO DE LENORA</p>
-          </div>
-
-          <h1>
-            Uma cidade.<br>
-            <em>Milhares de histórias.</em>
-          </h1>
-
-          <p class="hero-copy">
-            Conheça Vox Populis, explore o estado de Lenora
-            e descubra a comunidade por trás da cidade.
-          </p>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="#sobre">
-              Conheça a cidade <span>↗</span>
-            </a>
-            <a class="button button-outline" href="#mapa">
-              Explorar Lenora
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-side-note" aria-hidden="true">
-          <span class="side-note-number">01</span>
-          <span class="side-note-line"></span>
-          <span class="side-note-text">LENORA<br>UNITED STATES</span>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ESTADO DE LENORA · ROLEPLAY</p>
+        <h1>Uma cidade.<br><em>Muitas vozes.</em></h1>
+        <p class="hero-copy">Vox Populis é um espaço de histórias, encontros e decisões. Uma cidade construída por quem vive nela — e cuja identidade nasce da voz popular.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://discord.gg/r38MKpEkjY" target="_blank" rel="noopener noreferrer">Faça parte de Vox <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#lenora">Conheça Lenora <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-
-      <div class="hero-bottom">
-        <span>VOX POPULIS</span>
-        <span>UMA COMUNIDADE, INÚMERAS HISTÓRIAS</span>
-        <span>01 — 03</span>
+      <div class="hero-side-note" aria-hidden="true"><span>40° 43' N</span><i></i><span>LENORA</span></div>
+      <div class="skyline" aria-hidden="true">
+        <span class="tower tower-a"></span><span class="tower tower-b"></span><span class="tower tower-c"></span>
+        <span class="tower tower-d"></span><span class="tower tower-e"></span><span class="tower tower-f"></span>
+        <span class="tower tower-g"></span><span class="tower tower-h"></span><span class="tower tower-i"></span>
+        <span class="skyline-ground"></span>
       </div>
-
-      <div class="city-skyline" aria-hidden="true">
-        <span class="skyline-building building-1"></span>
-        <span class="skyline-building building-2"></span>
-        <span class="skyline-building building-3"></span>
-        <span class="skyline-building building-4"></span>
-        <span class="skyline-building building-5"></span>
-        <span class="skyline-building building-6"></span>
-        <span class="skyline-building building-7"></span>
-        <span class="skyline-building building-8"></span>
-        <span class="skyline-building building-9"></span>
-        <span class="skyline-building building-10"></span>
-        <span class="skyline-building building-11"></span>
-        <span class="skyline-building building-12"></span>
-      </div>
+      <div class="hero-bottom-label"><span>VOX POPULIS</span><span>01 — 04</span></div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="section intro" id="sobre">
-      <div class="section-label">
-        <span>01</span>
-        <span class="section-kicker">BEM-VINDO A LENORA</span>
-      </div>
-
+    <section class="intro section" id="sobre">
+      <div class="section-topline"><span>01 / SOBRE</span><span class="topline-rule"></span><span>UMA COMUNIDADE EM MOVIMENTO</span></div>
       <div class="intro-grid">
-        <h2>Uma cidade construída<br>por seus cidadãos.</h2>
-
-        <div class="intro-text">
-          <p>
-            Vox Populis é uma cidade de roleplay ambientada no estado
-            fictício de Lenora. Este portal reúne informações sobre
-            a cidade, seu território e os canais oficiais da comunidade.
-          </p>
-
-          <p class="muted">
-            Explore a cidade e descubra tudo o que Lenora tem a oferecer.
-          </p>
-
-          <a class="editorial-link" href="#mapa">
-            Conheça o território <span>→</span>
-          </a>
+        <div>
+          <p class="eyebrow">A VOZ DA CIDADE</p>
+          <h2>O nome é uma ideia.<br><em>A cidade é feita de pessoas.</em></h2>
         </div>
+        <div class="intro-copy">
+          <p>Vox Populis representa a participação de cada cidadão na construção da cidade. Aqui, personagens têm histórias, escolhas têm consequências e a convivência é parte essencial da experiência.</p>
+          <p class="muted">Mais do que ocupar um mapa, é dar vida a um lugar compartilhado.</p>
+          <a class="inline-link" href="https://www.tiktok.com/@voxpopuliss" target="_blank" rel="noopener noreferrer">Acompanhe Vox nas redes <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="principles">
+        <article class="principle">
+          <span class="principle-number">01</span><span class="principle-symbol">⚖</span>
+          <h3>Justiça</h3><p>Regras claras, responsabilidade e respeito ao direito de defesa.</p>
+        </article>
+        <article class="principle">
+          <span class="principle-number">02</span><span class="principle-symbol">◎</span>
+          <h3>Participação</h3><p>Uma comunidade em que cada voz pode contribuir para a cidade.</p>
+        </article>
+        <article class="principle">
+          <span class="principle-number">03</span><span class="principle-symbol">⌂</span>
+          <h3>Identidade</h3><p>Uma cidade com cultura, lugares e histórias próprias.</p>
+        </article>
       </div>
     </section>
 
-    <!-- MAPA DE LENORA -->
-    <section class="section map-section" id="mapa">
-      <div class="map-heading">
-        <div class="section-kicker">EXPLORE O ESTADO</div>
-        <h2>Lenora, vista de cima.</h2>
-        <p>Conheça o território e descubra a cidade.</p>
+    <section class="lenora-section section" id="lenora">
+      <div class="section-topline"><span>02 / TERRITÓRIO</span><span class="topline-rule"></span><span>ESTADO DE LENORA</span></div>
+      <div class="lenora-heading">
+        <div><p class="eyebrow">CONHEÇA O ESTADO</p><h2>Lenora, em<br><em>seus próprios termos.</em></h2></div>
+        <p>Um cenário urbano de grandes avenidas, bairros distintos e uma paisagem que combina a energia de uma metrópole com a personalidade de seus habitantes.</p>
       </div>
-
-      <div class="map-container">
-        <img
-          src="assets/mapa-lenora.png"
-          alt="Mapa completo da cidade de Lenora"
-          class="lenora-map"
-          loading="lazy"
-        >
+      <div class="map-frame">
+        <div class="map-caption"><span>MAPA DO ESTADO</span><span>LENORA · VOX POPULIS</span></div>
+        <img class="lenora-map" src="assets/mapa-lenora.png" alt="Mapa completo do estado fictício de Lenora" data-fallback="map">
+        <div class="map-fallback" hidden>
+          <span class="map-fallback-mark">L</span>
+          <strong>Mapa de Lenora</strong>
+          <p>Coloque o arquivo <code>mapa-lenora.png</code> dentro da pasta <code>assets</code> para exibir o mapa aqui.</p>
+        </div>
+        <div class="map-bottom"><span>UM TERRITÓRIO, INÚMERAS HISTÓRIAS.</span><span>VP — LENORA</span></div>
       </div>
+      <div class="lenora-footnote"><span class="footnote-star">✳</span><p>Lenora é o cenário de Vox Populis: um estado fictício criado para dar contexto e personalidade às histórias da comunidade.</p></div>
     </section>
 
-    <!-- RÁDIOS -->
-    <section class="radio-section" id="radios">
-      <div class="radio-inner">
-        <div class="section-label radio-label">
-          <span>02</span>
-          <span class="section-kicker">SINTONIZE LENORA</span>
-        </div>
-
-        <div class="radio-heading">
-          <div>
-            <h2>As rádios da cidade.</h2>
-            <p>Música e programação para acompanhar a cidade.</p>
-          </div>
-
-          <span class="radio-frequency">ON AIR · LENORA</span>
-        </div>
-
-        <div class="radio-list">
-          <article class="radio-card">
-            <span class="radio-symbol">♫</span>
-
-            <div class="radio-info">
-              <span class="radio-caption">ESTAÇÃO PRINCIPAL</span>
-              <h3>Lenora FM</h3>
-              <p>A estação musical de Vox Populis.</p>
-            </div>
-
-            <a class="text-link" id="fmLink" href="#" target="_blank" rel="noopener">
-              Ouvir rádio <span>↗</span>
-            </a>
-          </article>
-
-          <article class="radio-card">
-            <span class="radio-symbol">♬</span>
-
-            <div class="radio-info">
-              <span class="radio-caption">PROGRAMAÇÃO ESPECIAL</span>
-              <h3>Lenora Jazz Radio</h3>
-              <p>Uma programação dedicada ao jazz.</p>
-            </div>
-
-            <a class="text-link" id="jazzLink" href="#" target="_blank" rel="noopener">
-              Ouvir rádio <span>↗</span>
-            </a>
-          </article>
-        </div>
+    <section class="radio-section section" id="radio">
+      <div class="radio-copy">
+        <div class="section-topline light"><span>03 / TRANSMISSÃO</span><span class="topline-rule"></span><span>NO AR</span></div>
+        <p class="eyebrow">A FREQUÊNCIA DA CIDADE</p>
+        <h2>Lenora<br><em>no rádio.</em></h2>
+        <p>Uma trilha sonora para acompanhar a cidade. Entre transmissões, músicas e atmosferas, a rádio faz parte da identidade de Lenora.</p>
       </div>
+      <div class="radio-stations">
+        <article class="station-card">
+          <div class="station-dial"><span>FM</span><strong>01</strong></div>
+          <div class="station-info"><span class="station-status">TRANSMISSÃO</span><h3>Lenora FM</h3><p>A voz e o ritmo da cidade.</p></div>
+          <span class="station-soon">EM BREVE</span>
+        </article>
+        <article class="station-card">
+          <div class="station-dial jazz"><span>JZ</span><strong>02</strong></div>
+          <div class="station-info"><span class="station-status">TRANSMISSÃO</span><h3>Lenora Jazz</h3><p>Uma frequência para desacelerar.</p></div>
+          <span class="station-soon">EM BREVE</span>
+        </article>
+      </div>
+      <div class="radio-bottomline"><span>LENORA BROADCASTING</span><span>EST. VOX POPULIS</span></div>
     </section>
 
-    <!-- COMUNIDADE -->
-    <section class="section community-section" id="comunidade">
+    <section class="community-section section" id="comunidade">
+      <div class="community-art" aria-hidden="true">
+        <div class="art-sun"></div><div class="art-building art-building-1"></div><div class="art-building art-building-2"></div><div class="art-building art-building-3"></div>
+        <div class="art-road"></div><div class="art-sign">VOX<br><small>POPULIS</small></div>
+        <span class="art-caption">A CIDADE É SUA TAMBÉM.</span>
+      </div>
       <div class="community-copy">
-        <div class="section-label">
-          <span>03</span>
-          <span class="section-kicker">FAÇA PARTE</span>
+        <div class="section-topline"><span>04 / COMUNIDADE</span><span class="topline-rule"></span></div>
+        <p class="eyebrow">SEU LUGAR EM LENORA</p>
+        <h2>As histórias<br><em>começam aqui.</em></h2>
+        <p>Conheça a comunidade, crie seu personagem e encontre seu espaço em Vox Populis. A cidade está pronta para receber novas histórias.</p>
+        <div class="community-actions">
+          <a class="button button-primary" href="https://discord.gg/r38MKpEkjY" target="_blank" rel="noopener noreferrer">Entrar na comunidade <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="https://www.tiktok.com/@voxpopuliss" target="_blank" rel="noopener noreferrer">Acompanhar no TikTok <span aria-hidden="true">↗</span></a>
         </div>
-
-        <h2>A cidade também<br>é sua.</h2>
-
-        <p>
-          Acompanhe os canais oficiais de Vox Populis,
-          participe da comunidade e ajude o projeto a continuar crescendo.
-        </p>
-      </div>
-
-      <div class="community-actions">
-        <a class="button button-dark" id="discordLink" href="#" target="_blank" rel="noopener">
-          Entrar no Discord <span>↗</span>
-        </a>
-
-        <a class="button button-light" id="tiktokLink" href="#" target="_blank" rel="noopener">
-          Acompanhar no TikTok <span>↗</span>
-        </a>
-
-        <a class="support-link" id="supportLink" href="#" target="_blank" rel="noopener">
-          Apoie Vox Populis <span>→</span>
-        </a>
-
-        <p class="support-note">
-          O link de apoio será direcionado a uma plataforma externa.
-          Nenhuma chave Pix pessoal será exibida neste site.
-        </p>
+        <p class="community-small">Vox Populis · Estado fictício de Lenora</p>
       </div>
     </section>
-
   </main>
 
-  <!-- RODAPÉ -->
   <footer class="site-footer">
-    <div class="footer-main">
-      <a class="footer-brand" href="#inicio">VOX POPULIS</a>
-      <span class="footer-subtitle">PORTAL OFICIAL DE LENORA</span>
-    </div>
-
-    <div class="footer-bottom">
-      <p>
-        Vox Populis é uma comunidade de roleplay.
-        Lenora e suas instituições são fictícias.
-      </p>
-
-      <small>
-        © <span id="year"></span> Vox Populis. Todos os direitos reservados.
-      </small>
-    </div>
+    <a class="footer-brand" href="#inicio">VOX POPULIS</a>
+    <p>Uma cidade. Muitas vozes.</p>
+    <div class="footer-links"><a href="#sobre">Sobre</a><a href="#lenora">Lenora</a><a href="#radio">Rádios</a><a href="https://discord.gg/r38MKpEkjY" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="https://www.tiktok.com/@voxpopuliss" target="_blank" rel="noopener noreferrer">TikTok ↗</a></div>
+    <small>© <span id="year"></span> Vox Populis. Todos os direitos reservados.</small>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
-```

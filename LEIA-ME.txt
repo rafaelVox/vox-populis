@@ -1,25 +1,23 @@
-VOX POPULIS — PORTAL OFICIAL DE LENORA
+VOX POPULIS — SITE
 
-COMO ABRIR:
-1. Extraia a pasta do ZIP.
-2. Abra a pasta VOX-POPULIS-SITE.
-3. Dê dois cliques em index.html para abrir no navegador.
+Arquivos:
+- index.html
+- style.css
+- script.js
+- assets/logo-vox.png       (adicione sua logo original convertida para PNG)
+- assets/mapa-lenora.png    (adicione o mapa de Lenora sem alterar a imagem)
 
-ARQUIVOS:
-- index.html: conteúdo e estrutura.
-- style.css: aparência do site.
-- script.js: links e pequenas interações.
-- assets/logo-vox.webp: logo enviada.
+IMPORTANTE:
+1. Os arquivos do site devem ficar na raiz do repositório.
+2. A logo e o mapa devem ficar dentro da pasta "assets".
+3. Os nomes precisam ser exatamente:
+   logo-vox.png
+   mapa-lenora.png
+4. O site continua funcionando mesmo se uma imagem estiver ausente: a logo usa um monograma e o mapa mostra uma mensagem orientativa.
+5. Os links do Discord e TikTok já estão configurados. As rádios aparecem como "Em breve" porque os endereços de transmissão ainda não foram fornecidos.
+6. Não há seção de jornal, empresas, comunicados ou endereço de e-mail.
 
-COMO COLOCAR OS LINKS:
-1. Abra script.js no Bloco de Notas ou VS Code.
-2. Dentro do objeto LINKS, cole os endereços entre aspas:
-   discord: "https://discord.gg/SEU-LINK",
-   tiktok: "https://www.tiktok.com/@SEU-PERFIL",
-   support: "LINK-DA-PAGINA-DE-APOIO",
-   lenoraFM: "LINK-DA-LENORA-FM",
-   lenoraJazz: "LINK-DA-LENORA-JAZZ"
-3. Salve o arquivo.
-
-Os links ainda estão vazios porque os endereços reais não foram enviados nesta conversa.
-O site ainda não está publicado na internet; ele abre localmente no computador.
+Para publicar:
+- Substitua os arquivos index.html, style.css e script.js no repositório GitHub.
+- Envie logo-vox.png e mapa-lenora.png para a pasta assets.
+- Faça commit das alterações e aguarde a publicação no Cloudflare.
